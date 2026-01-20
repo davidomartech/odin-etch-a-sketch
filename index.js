@@ -13,6 +13,7 @@ function loadGrid(size = 16) {
 
 const gridContainerElement = document.querySelector(".grid-container");
 gridContainerElement.addEventListener("mouseover", (e) => {
+  if (e.ctrlKey) return;
   if (e.target.style.backgroundColor === "") {
     e.target.classList.add("darken");
   }
