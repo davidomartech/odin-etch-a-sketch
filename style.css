@@ -16,10 +16,6 @@ html {
   border: 1px solid black;
 }
 
-.darken {
-  background-color: black;
-}
-
 .grid-load-btn {
   display: block;
   margin: 32px auto;

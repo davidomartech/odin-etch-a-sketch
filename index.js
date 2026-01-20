@@ -15,7 +15,7 @@ const gridContainerElement = document.querySelector(".grid-container");
 gridContainerElement.addEventListener("mouseover", (e) => {
   if (e.ctrlKey) return;
   if (e.target.style.backgroundColor === "") {
-    e.target.classList.add("darken");
+    e.target.style.backgroundColor = generateRandomRGB();
   }
 });
 
@@ -26,5 +26,14 @@ loadGridBtn.addEventListener("click", (e) => {
   gridContainerElement.replaceChildren();
   loadGrid(gridSize);
 });
+
+//generates random CSS rgb string => rgb(123,123,123)
+function generateRandomRGB() {
+  const r = Math.floor(Math.random() * 256);
+  const g = Math.floor(Math.random() * 256);
+  const b = Math.floor(Math.random() * 256);
+
+  return `rgb(${r},${g},${b})`;
+}
 
 loadGrid();
