@@ -9,4 +9,11 @@ function loadGrid(size = 16) {
   }
 }
 
+const gridContainerElement = document.querySelector(".grid-container");
+gridContainerElement.addEventListener("mouseover", (e) => {
+  if (e.target.style.backgroundColor === "") {
+    e.target.style.backgroundColor = "black";
+  }
+});
+
 loadGrid();
